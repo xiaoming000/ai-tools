@@ -2,7 +2,7 @@
 
 > 文档目的：把项目组已落地的 AI 开发方式标准化，供全体成员统一使用。核心目标是两件事：**让 AI 按项目规范干活、少改错老逻辑**，以及**让每一步过程与结果沉淀到 `hwmis-doc`，全组可共享、可追溯**。
 > 适用工具：Kimi Code、Cursor 等支持 Skills / Rules / MCP 的 Agent 工具。
-> 前置配置：MCP（数据库、日志、TAPD）安装与密钥配置见姊妹篇[《完善本地agents信息源和工具》](../完善本地agents信息源和工具.md)，本文不再重复安装步骤。
+> 前置配置：MCP（数据库、日志、TAPD）安装与密钥配置见姊妹篇[《完善本地agents信息源和工具》](./完善本地agents信息源和工具.md)，本文不再重复安装步骤。
 
 ---
 
@@ -65,8 +65,6 @@ TAPD / 语雀上的产品需求
 ⑦ 代码审查（AI 审查 + 人工在 IDE / GitLab 看原始 Diff）
    产出：P0~P3 问题清单 + 范围外行为核对 → 人筛选确认后修复
    主技能：dev-review（/审查）
-   配合技能：code-rules-audit（项目规范符合性专项检查，可选）；
-             code-review-expert（通用 SOLID / 安全审查视角补充，可选）
   │
   ▼
 ⑧ 上线交付与归档
@@ -139,6 +137,10 @@ hwmis-doc/项目需求/{分类}/【YYMMDD】【模块】需求标题/
 | 07 | [代码审查](./07-代码审查.md) | `dev-review`（`/审查`、`/review`） | 必做 |
 | 08 | [上线交付与文档归档](./08-上线交付与文档归档.md) | `dev-updated-doc`、`dev-release-notice`（`/上线清单`） | 必做 |
 | 09 | [人工介入与审查笔记](./09-人工介入与审查笔记.md) | 人工介入节点 + 基于本地 IDE Git / 远程 GitLab 原始 Diff 的审查方法 | 强烈推荐（教人怎么高效审查 AI 产出） |
+
+> 配套资源目录：
+> - [`skills/`](./skills/)：各阶段配套技能的独立副本包，方便单独拷取分发；
+> - [`other/`](./other/)：主流程外的补充工具介绍文档。例如 [《dev-git-merge-dev：合并到 develop 并触发 Jenkins 测试构建》](./other/dev-git-merge-dev介绍.md)（开发自测后一键合入 `develop` 并触发 `test-php-mis` 测试环境构建）。
 
 ---
 
