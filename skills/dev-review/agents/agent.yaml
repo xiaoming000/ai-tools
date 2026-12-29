@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码审查（dev-review）"
+  short_description: "资深工程师级代码审查：SOLID、安全、日志规范、MySQL 性能、项目 rules"
+  default_prompt: "审查当前 git 变更，覆盖 SOLID、安全、错误处理、AI 生成代码专项、项目 rules 遵守、日志规范（FileLogService）与 MySQL 慢查询，按 P0-P3 输出全局编号的问题清单。"
+
+# 与 Agent 提供方无关的 skill，可用于任意 LLM 提供商。
+# 无需厂商特定配置。

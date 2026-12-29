@@ -1,0 +1,22 @@
+items:
+  - doc_id: sales.order.foreign.overview
+    title: 外销订单
+    doc_type: menu_overview
+    menu_id: sales.order.foreign
+    menu_path: 销售管理 / 订单管理 / 外销订单
+    document: 系统菜单/销售管理/订单管理/外销订单/README.md
+    nav_file: 系统菜单/navigation.yaml
+    parent_id: sales.order
+    attach_existing: true
+    priority: 10
+    depends_on: []
+  - doc_id: sales.order.foreign.cancel
+    title: 取消订单
+    doc_type: menu_feature
+    menu_id: sales.order.foreign.cancel
+    menu_path: 销售管理 / 订单管理 / 外销订单 / 取消订单
+    document: 系统菜单/销售管理/订单管理/外销订单/取消订单.md
+    nav_file: 系统菜单/销售管理/订单管理/外销订单/navigation.yaml
+    priority: 20
+    depends_on:
+      - sales.order.foreign.overview
